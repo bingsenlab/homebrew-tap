@@ -1,9 +1,9 @@
 cask "glass-proxy" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.3.1"
-  sha256 arm:   "78352a52500f73937c317d828a45c454fcf31db7bf4de77ff4b33f7244dc2c39",
-         intel: "7a5c4ec12877a6222f5053272708dc86abf76bbaf3c137a8c99dc513563a79c9"
+  version "0.3.2"
+  sha256 arm:   "345d1fee1f9d1b03f303da79d850861fb715d68f23d7bc9207b89d31b873a14c",
+         intel: "51f86df999a5949336b76845256cb0da445c49c4992b00d9b6a7e112507bf9df"
 
   url "https://github.com/bingsenlab/glass-proxy/releases/download/v#{version}/GlassProxy_#{version}_#{arch}.dmg"
   name "GlassProxy"
