@@ -1,9 +1,9 @@
 cask "glass-proxy" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.2.0"
-  sha256 arm:   "be62ead5f489571e7bf54a7a2385b9e41dedca001b510794eb4b29e007bd7471",
-         intel: "9c5de801afeb3f1484e905beff15a614e935a1f7611dff3300c0e921c7388940"
+  version "0.3.0"
+  sha256 arm:   "50abe45dd6ae53734e90110a912930a612a48a024c820e47ddf19915c0028e72",
+         intel: "be0cba6e20c1150208c2a98fc674b2a9bb7fb0cdcfcc00e5eaa6825e24ad7a68"
 
   url "https://github.com/bingsenlab/glass-proxy/releases/download/v#{version}/GlassProxy_#{version}_#{arch}.dmg"
   name "GlassProxy"
@@ -18,6 +18,7 @@ cask "glass-proxy" do
   depends_on macos: ">= :monterey"
 
   app "GlassProxy.app"
+  binary "#{appdir}/GlassProxy.app/Contents/MacOS/glassproxy"
 
   zap trash: [
     "~/Library/Application Support/com.bingsenlab.glassproxy",
